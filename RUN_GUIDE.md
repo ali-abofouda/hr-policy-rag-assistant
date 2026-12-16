@@ -10,7 +10,7 @@ Ensure your PowerShell session has navigated to the project root directory and t
 
 ```powershell
 # Navigate to the project root
-cd d:\Code\AI\rag-mastery\projects\01-rag-applications\01-hr-policy-rag-assistant
+cd D:\Code\ai-ml\hr-policy-rag-assistant
 
 # Activate the virtual environment
 .\hrrenv\Scripts\Activate.ps1

@@ -45,7 +45,7 @@ flowchart TD
 ## 2. Directory Layout & Package Taxonomy
 
 ```text
-projects/01-rag-applications/01-hr-policy-rag-assistant/
+hr-policy-rag-assistant/
 ├── src/                                  # Pure Domain-Driven Source Tree
 │   ├── main.py                           # FastAPI Application Factory & Lifespan
 │   │

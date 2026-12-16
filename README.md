@@ -44,7 +44,7 @@ The project is architected with a **Dual Pipeline Design**, allowing developers 
 ## Directory Layout
 
 ```text
-01-hr-policy-rag-assistant/
+hr-policy-rag-assistant/
 ├── README.md               # Architecture specification and manual
 ├── requirements.txt        # Pinned project dependencies (FastAPI, Streamlit, Qdrant, etc.)
 ├── Dockerfile              # Production container with build-time BM25 pre-download
@@ -122,7 +122,7 @@ The project is architected with a **Dual Pipeline Design**, allowing developers 
 Clone the repository and set up a Python 3.12 virtual environment:
 
 ```bash
-cd projects/01-rag-applications/01-hr-policy-rag-assistant
+cd hr-policy-rag-assistant
 python -m venv hrrenv
 .\hrrenv\Scripts\activate
 pip install -r requirements.txt
